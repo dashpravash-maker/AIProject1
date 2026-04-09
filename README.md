@@ -1,1 +1,2 @@
-# AIProject1
+# AIProject1 plan
+execute
